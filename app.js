@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');let d;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();d=e;document.getElementById('i').onclick=()=>d.prompt();});
